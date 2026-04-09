@@ -1,0 +1,38 @@
+body{
+margin: 0;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+background-color: blanchedalmond;
+}
+.services{
+padding: 45px;
+text-align: center;
+}
+.services h1{
+color: navy;
+padding-bottom: 30px;
+
+}
+
+.services-container{
+display: flex;
+justify-content: center;
+gap: 20px;
+flex-wrap: wrap;
+
+}
+.service-card{
+background-color: bisque;
+width: 270px;
+padding: 20px;
+border-radius: 10px;
+box-shadow:6px 3px 3px grey ;
+transform: transform 0.8s;
+
+}
+.service-card-hover{
+transform: translateY(-20px)
+}
+.service-card h2{
+
+    color: navy;
+}
